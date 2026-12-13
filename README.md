@@ -26,3 +26,4 @@ An end-to-end empirical econometrics and corporate strategy engine benchmarking 
 ### Connect
 - **Live Simulator:** [geofin-resilience.streamlit.app](https://geofin-resilience.streamlit.app)
 - **GitHub:** [github.com/efesolak](https://github.com/efesolak)
+- **LinkedIn:** [linkedin.com/in/efesolak](https://www.linkedin.com/in/efesolak)
